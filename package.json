@@ -1,0 +1,21 @@
+{
+  "name": "reactbasic",
+  "version": "1.0.0",
+  "description": "\"Learning React\"",
+  "repository": {
+    "type": "git",
+    "url": " "
+  },
+  "license": "ISC",
+  "author": "Viney Sharma",
+  "type": "commonjs",
+  "main": "originalReact.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "parcel": "^2.16.4",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  }
+}
